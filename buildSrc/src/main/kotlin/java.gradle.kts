@@ -27,4 +27,11 @@ tasks {
     compileJava {
         options.encoding = "UTF-8"
     }
+
+    withType<Jar>().configureEach {
+        from(rootProject.layout.projectDirectory) {
+            include("LICENSE.md", "LICENSES/**")
+            into("META-INF/grunteon")
+        }
+    }
 }

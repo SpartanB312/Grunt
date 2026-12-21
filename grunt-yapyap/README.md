@@ -1,2 +1,1 @@
-All files and including any files in any subdirectories in this directory are licensed under PolyForm Strict License
-1.0.0 
+Yapyap uses the project-wide [Grunteon License 1.0](../LICENSE.md), a modified version of the Apache License 2.0.

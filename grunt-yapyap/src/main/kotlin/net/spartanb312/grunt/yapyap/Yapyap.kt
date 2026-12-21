@@ -17,7 +17,8 @@ import net.spartanb312.grunteon.obfuscator.util.INTERNAL
 
 /**
  * Grunteon enhancement extension package
- * license: PolyForm Strict License 1.0.0
+ * Grunteon License 1.0, a modified version of the Apache License 2.0.
+ * See LICENSE.md at the repository root.
  */
 
 const val PLUGIN_NAME = "Yapyap"

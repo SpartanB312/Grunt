@@ -81,6 +81,7 @@ tasks.register<Jar>("packageUniversalUberJar") {
         "module-info.class",
     )
 
+    dependsOn(configurations.runtimeClasspath)
     from(sourceSets.main.get().output)
     from({
         (configurations.runtimeClasspath.get() + universalComposeDesktopRuntime)
@@ -90,6 +91,8 @@ tasks.register<Jar>("packageUniversalUberJar") {
 
     doLast {
         val requiredEntries = listOf(
+            "META-INF/grunteon/LICENSE.md",
+            "META-INF/grunteon/LICENSES/Apache-2.0.txt",
             "net/spartanb312/grunteon/ui/AppKt.class",
             "net/spartanb312/grunteon/obfuscator/Grunteon.class",
             "net/spartanb312/grunt/ir/ssa/core/SSAFunction.class",

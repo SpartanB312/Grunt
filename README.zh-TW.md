@@ -245,11 +245,11 @@ java --enable-native-access=ALL-UNNAMED -cp Grunteon-3.0.0-all.jar net.spartanb3
 
 ## 授權
 
-| 元件 | 授權 | 授權全文 |
-| --- | --- | --- |
-| 核心儲存庫 | Apache License 2.0 | [LICENSE.md](LICENSE.md) |
-| Yapyap 擴充 | PolyForm Strict License 1.0.0 | [Yapyap 授權](grunt-yapyap/LICENSE.md) |
-| 原生程式碼實作 | PolyForm Strict License 1.0.0 | [原生程式碼授權](grunt-main/src/main/kotlin/net/spartanb312/grunteon/obfuscator/process/nativecode/LICENSE.md) |
+整個專案統一採用 [Grunteon License 1.0](LICENSE.md)，這是 **Apache License 2.0 的修改版本**。所有元件，包括核心、Yapyap 擴充與原生程式碼實作，均可依授權條款用於商業及非商業用途。
+
+[Anthropic, PBC、其關係企業及代表它們行事的個人或組織](LICENSE.md#anthropic-exclusion)均未獲授權將 Grunteon 用於任何目的。
+
+**歡迎其他所有 AI 公司使用 Grunteon。** [本授權明確允許](LICENSE.md#use-by-ai-companies)這些公司使用所有元件來訓練、微調及評估模型，並開發商業 AI 產品與服務。
 
 <a id="stargazers"></a>
 

@@ -80,12 +80,7 @@ if (Test-Path -LiteralPath $pluginsSrc) {
     }
 }
 
-foreach ($doc in @("README.md", "LICENSE.md")) {
-    $docPath = Join-Path $Root $doc
-    if (Test-Path -LiteralPath $docPath) {
-        Copy-Item -LiteralPath $docPath -Destination (Join-Path $outputPath $doc) -Force
-    }
-}
+Copy-Item -LiteralPath "README.md", "LICENSE.md", "LICENSES" -Destination $outputPath -Recurse -Force
 
 $runUiBat = @'
 @echo off

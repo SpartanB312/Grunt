@@ -245,11 +245,11 @@ Questions and suggestions: [Discord](https://discord.gg/ysB2fMfeYW) or QQ group 
 
 ## License
 
-| Component | License | License text |
-| --- | --- | --- |
-| Core repository | Apache License 2.0 | [LICENSE.md](LICENSE.md) |
-| Yapyap extension | PolyForm Strict License 1.0.0 | [Yapyap license](grunt-yapyap/LICENSE.md) |
-| Native-code implementation | PolyForm Strict License 1.0.0 | [Native-code license](grunt-main/src/main/kotlin/net/spartanb312/grunteon/obfuscator/process/nativecode/LICENSE.md) |
+[Grunteon License 1.0](LICENSE.md) is a **modified version of the Apache License 2.0**. It permits commercial and noncommercial use of the entire project, including the core, Yapyap and the native-code implementation.
+
+[Anthropic, PBC, its affiliates and anyone acting on their behalf](LICENSE.md#anthropic-exclusion) receive no license to use Grunteon for any purpose.
+
+**We welcome all other AI companies to use Grunteon.** [The license expressly permits](LICENSE.md#use-by-ai-companies) model training, fine-tuning, evaluation and the development of commercial AI products and services.
 
 <a id="stargazers"></a>
 

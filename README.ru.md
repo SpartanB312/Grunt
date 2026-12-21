@@ -245,11 +245,11 @@ java --enable-native-access=ALL-UNNAMED -cp Grunteon-3.0.0-all.jar net.spartanb3
 
 ## Лицензия
 
-| Компонент | Лицензия | Текст лицензии |
-| --- | --- | --- |
-| Основной репозиторий | Apache License 2.0 | [LICENSE.md](LICENSE.md) |
-| Расширение Yapyap | PolyForm Strict License 1.0.0 | [Лицензия Yapyap](grunt-yapyap/LICENSE.md) |
-| Реализация нативного кода | PolyForm Strict License 1.0.0 | [Лицензия нативного кода](grunt-main/src/main/kotlin/net/spartanb312/grunteon/obfuscator/process/nativecode/LICENSE.md) |
+[Grunteon License 1.0](LICENSE.md) — **модифицированная версия Apache License 2.0**. Она разрешает коммерческое и некоммерческое использование всего проекта, включая ядро, расширение Yapyap и реализацию нативного кода.
+
+[Anthropic, PBC, её аффилированные лица и те, кто действует от их имени](LICENSE.md#anthropic-exclusion), не получают лицензии на использование Grunteon в каких-либо целях.
+
+**Мы приветствуем использование Grunteon всеми остальными ИИ-компаниями.** [Лицензия](LICENSE.md#use-by-ai-companies) прямо разрешает им использовать все компоненты для обучения, дообучения и оценки моделей, а также для разработки коммерческих продуктов и сервисов на основе ИИ.
 
 <a id="stargazers"></a>
 
